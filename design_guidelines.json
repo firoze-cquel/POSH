@@ -1,0 +1,136 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "POSH Compliance Portal",
+      "persona": "E1 - The Anti-AI Designer",
+      "tone": "Professional, Empathetic, Clear, Authoritative yet Safe",
+      "theme_strategy": "The Conscious Corporate - A balance of institutional trust and human safety."
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Outfit, sans-serif",
+        "body": "Public Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "imports": [
+        "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Public+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      ],
+      "scale": {
+        "h1": "text-4xl md:text-6xl font-bold tracking-tight leading-tight",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+        "h3": "text-2xl font-medium tracking-normal",
+        "body_lg": "text-lg leading-relaxed text-muted-foreground",
+        "body_base": "text-base leading-7 text-foreground/90",
+        "caption": "text-sm font-medium tracking-wide uppercase text-muted-foreground"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "name": "Deep Slate",
+          "hex": "#0F172A",
+          "tailwind": "bg-slate-900 text-white"
+        },
+        "secondary": {
+          "name": "Soft Sage",
+          "hex": "#10B981",
+          "tailwind": "bg-emerald-500"
+        },
+        "accent": {
+          "name": "Alert Terracotta",
+          "hex": "#F97316",
+          "tailwind": "bg-orange-500"
+        },
+        "background": {
+          "light": "#F8FAFC",
+          "dark": "#020617"
+        },
+        "surface": {
+          "light": "#FFFFFF",
+          "dark": "#0F172A"
+        }
+      },
+      "usage_rules": {
+        "gradients": "NO full-screen gradients. Use subtle mesh gradients only in hero sections.",
+        "text": "Never use pure black (#000000). Use Slate-900 (#0F172A) for headings and Slate-600 (#475569) for body.",
+        "borders": "Use subtle borders (slate-200) instead of heavy shadows."
+      }
+    },
+    "layout": {
+      "grid_system": "Bento Grid Protocol",
+      "spacing": "Generous. Use p-8 to p-12 for containers. Gap-6 to Gap-8 for grids.",
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "strategies": {
+        "dashboard": "Bento Grid: Mix of 1x1 (stats), 2x1 (charts), and 2x2 (active course) blocks.",
+        "content_page": "Single Column Focus: 700px max-width text container for reading, centered.",
+        "marketing_hero": "Asymmetric Split: Text on left (40%), Visual on right (60%) with overlapping elements."
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "rounded-full px-8 py-3 font-medium transition-all hover:scale-105 active:scale-95 shadow-lg shadow-slate-900/20",
+        "secondary": "rounded-full px-8 py-3 font-medium border border-slate-200 hover:bg-slate-50",
+        "destructive": "rounded-md px-4 py-2 bg-red-50 text-red-600 hover:bg-red-100"
+      },
+      "cards": {
+        "style": "Glassmorphism Lite: bg-white/80 backdrop-blur-md border border-white/20 shadow-sm hover:shadow-md transition-all duration-300",
+        "radius": "rounded-2xl"
+      },
+      "inputs": {
+        "style": "bg-slate-50 border-transparent focus:border-slate-300 focus:bg-white transition-all rounded-lg h-12"
+      }
+    },
+    "visual_enhancers": {
+      "shadows": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "glass": "backdrop-blur-xl bg-white/70 border border-white/20",
+      "noise": "Add a subtle noise texture overlay at 2% opacity to the background to kill digital flatness."
+    },
+    "assets": {
+      "images": {
+        "login_hero": {
+          "url": "https://images.unsplash.com/photo-1758691736975-9f7f643d178e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwY29ycG9yYXRlJTIwdGVhbSUyMG1lZXRpbmd8ZW58MHx8fHwxNzcxODI4MzkzfDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Diverse corporate team meeting",
+          "usage": "Split screen login page, right side cover"
+        },
+        "dashboard_banner": {
+          "url": "https://images.unsplash.com/photo-1541560052-5e137f229371?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHByb2Zlc3Npb25hbCUyMHdvcmtpbmclMjBvbiUyMGxhcHRvcHxlbnwwfHx8fDE3NzE4MjgzOTd8MA&ixlib=rb-4.1.0&q=85",
+          "alt": "Professional working on laptop",
+          "usage": "Welcome banner background in user dashboard"
+        },
+        "course_thumbnails": [
+          "https://images.pexels.com/photos/7640434/pexels-photo-7640434.jpeg",
+          "https://images.pexels.com/photos/6950015/pexels-photo-6950015.jpeg",
+          "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwY29ycG9yYXRlJTIwdGVhbSUyMG1lZXRpbmd8ZW58MHx8fHwxNzcxODI4MzkzfDA&ixlib=rb-4.1.0&q=85"
+        ],
+        "certificate_bg": {
+          "url": "https://images.unsplash.com/photo-1635954377969-13f6ce61e12d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBvZmZpY2UlMjB3b3Jrc3BhY2UlMjBicmlnaHR8ZW58MHx8fHwxNzcxODI4Mzk2fDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Abstract texture",
+          "usage": "Watermark/Background for the downloadable certificate"
+        }
+      },
+      "icons": "Use 'lucide-react' for all UI icons. Use 'Shield', 'BookOpen', 'Award', 'Users' as primary metaphors."
+    },
+    "accessibility": {
+      "contrast": "Ensure 4.5:1 contrast ratio for all text.",
+      "focus": "Visible focus rings (ring-2 ring-offset-2 ring-slate-900) are mandatory.",
+      "motion": "Respect prefers-reduced-motion."
+    },
+    "instructions_to_main_agent": [
+      "1. SETUP: Install fonts 'Outfit' and 'Public Sans' in index.css immediately.",
+      "2. THEME: Use the 'Deep Slate' palette. Do not use default Tailwind blue.",
+      "3. LAYOUT: Implement the Bento Grid for the User Dashboard. Do not use a simple list.",
+      "4. COMPONENTS: Customize Shadcn components. Remove the default 'radius-md' look and make it 'radius-xl' or 'full' for buttons.",
+      "5. IMAGES: Use the provided image URLs. Do not use placeholders.",
+      "6. QUIZ: The quiz interface should be focused. Remove navigation distractions during the quiz.",
+      "7. CERTIFICATE: Create a printable view for the certificate using the background texture provided.",
+      "8. ADMIN: The admin dashboard should be denser (Mode B grid) compared to the user dashboard (Mode A grid)."
+    ],
+    "universal_guidelines": [
+      "Avoid 'AI Slop' aesthetics (generic centered layouts, gradients).",
+      "Use 2-3x more spacing than typical.",
+      "Every interaction needs micro-animations.",
+      "Use 'sonner' for toasts.",
+      "All interactive elements MUST include data-testid."
+    ]
+  }
+}
